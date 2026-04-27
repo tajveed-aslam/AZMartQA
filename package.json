@@ -1,0 +1,21 @@
+{
+  "name": "azmart-automation",
+  "version": "1.0.0",
+  "description": "Playwright automation framework for A&Z Mart — UI + API test suites",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test tests/ui",
+    "test:api": "npx playwright test tests/api",
+    "test:headed": "npx playwright test tests/ui --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:report": "npx playwright show-report",
+    "codegen": "npx playwright codegen http://localhost:3000"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0",
+    "dotenv": "^16.4.5"
+  }
+}
